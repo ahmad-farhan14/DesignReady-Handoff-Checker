@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "DesignReady"
+version = "1.0.0"
+id = "artifacts/design-ready"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21734
+
+[services.development]
+run = "pnpm --filter @workspace/design-ready run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/design-ready", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/design-ready/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21734"
+BASE_PATH = "/"
