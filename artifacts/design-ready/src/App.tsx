@@ -55,7 +55,7 @@ function DesignReadyApp() {
   return (
     <div className="min-h-[100dvh] bg-background text-foreground font-sans pb-20 selection:bg-primary/30 selection:text-primary-foreground">
       {/* Header & Hero */}
-      <header className="pt-16 pb-8 px-6 border-b border-border bg-card/30 backdrop-blur-md sticky top-0 z-10">
+      <header className="pt-16 pb-8 px-6 border-b border-border bg-card/30">
         <div className="max-w-6xl mx-auto flex flex-col items-center text-center">
           <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/10 text-primary border border-primary/20 text-xs font-semibold uppercase tracking-wider mb-4">
             <CheckCircle2 className="w-3.5 h-3.5" />
